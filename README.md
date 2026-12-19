@@ -10,8 +10,7 @@
 **问题提出**：考虑一个简单的由积分定义的序列
 
 
-$$E_n = \int_0^1 x^n \mathrm{e}^{x-1}\,\mathrm{d}x, \quad n = 1, 2, \cdots, \tag{E.1.3}$$
-
+$$E_n = \int_0^1 x^n \mathrm{e}^{x-1}\,\mathrm{d}x, \quad n = 1, 2, \cdots$$ 
 
 显然 $E_n > 0\ (n = 1, 2, \cdots)$，当 $n = 1$ 时，利用分部积分易得
 
@@ -28,24 +27,24 @@ $$E_n = \int_0^1 x^n \mathrm{e}^{x-1}\,\mathrm{d}x = \left. x^n \mathrm{e}^{x-1}
 也就是
 
 
-$$E_n = 1 - n E_{n-1}, \quad n = 2, 3, \cdots, \tag{E.1.4}$$
+$$E_n = 1 - n E_{n-1}, \quad n = 2, 3, \cdots, $$
 
 
 而再由式 (E.1.3)，可得
 
 
-$$E_n = \int_0^1 x^n \mathrm{e}^{x-1}\,\mathrm{d}x \le \int_0^1 x^n\,\mathrm{d}x = \frac{1}{n+1}. \tag{E.1.5}$$
+$$E_n = \int_0^1 x^n \mathrm{e}^{x-1}\,\mathrm{d}x \le \int_0^1 x^n\,\mathrm{d}x = \frac{1}{n+1}.$$
 
 **实验内容**：由递推关系式 (E.1.4)，可以得到计算式 (E.1.4) 积分序列 $\vert{}E_n\vert{}$ 的两种算法. 其一为式 (E.1.4) 的直接应用，即
 
 
-$$E_1 = 1/\mathrm{e}, \quad E_n = 1 - n E_{n-1}, \quad n = 2, 3, \cdots. \tag{E.1.6}$$
+$$E_1 = 1/\mathrm{e}, \quad E_n = 1 - n E_{n-1}, \quad n = 2, 3, \cdots$$
 
 
 另一种算法则是利用式 (E.1.4) 变形得到 $E_N = 0$（原图印作 $E_n = 0$），
 
 
-$$E_{n-1} = \frac{1 - E_n}{n}, \quad n = N-1, N-2, \cdots, 3, 2. \tag{E.1.7}$$
+$$E_{n-1} = \frac{1 - E_n}{n}, \quad n = N-1, N-2, \cdots, 3, 2. $$
 
 **实验要求**：
 
